@@ -1,0 +1,5 @@
+[build.environment]
+  # These values are not secrets: ARIFPAY_SANDBOX is a boolean flag (its value
+  # matches thousands of ordinary files), and NEXT_PUBLIC_* values are
+  # intentionally inlined into the client bundle by Next.js.
+  SECRETS_SCAN_OMIT_KEYS = "ARIFPAY_SANDBOX,NEXT_PUBLIC_SUPABASE_URL,NEXT_PUBLIC_SUPABASE_ANON_KEY,NEXT_PUBLIC_SITE_URL"
